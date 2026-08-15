@@ -99,7 +99,7 @@
                 <div class="shadow rounded overflow-hidden">
 
                     <iframe
-                        src="https://maps.google.com/maps?q=Dharuhera%20Haryana&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                        src="https://www.google.com/maps?q=28.472731,77.509097&output=embed"
                         width="100%"
                         height="650"
                         style="border:0;"

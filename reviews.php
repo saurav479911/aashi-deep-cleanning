@@ -2,7 +2,7 @@
 
 <?php
 $page_title = "Customer Reviews";
-$banner_image = "/AASHI-DEEP-CLEANNING/assets/image/reviews-banner.jpg";
+$banner_image = "/AASHI-DEEP-CLEANNING/assets/image/reviews-banner.png";
 include('includes/page-banner.php');
 ?>
 
