@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "bathroom-cleaning",
+    "pageTitle": "Professional Bathroom Cleaning",
+    "pageLead": "Deep cleaning for residential and commercial bathrooms to remove hard water stains and sanitize all surfaces.",
+    "aboutImage": "/images/bathroom-cleaning.webp",
+    "aboutTitle": "Thorough Bathroom Deep Cleaning",
+    "aboutParagraphs": [
+      "Bathrooms accumulate soap scum, hard water stains, and hidden bacteria that regular mopping can't remove. We provide a complete deep cleaning process that targets these stubborn areas.",
+      "Our team scrubs tiles, sanitizes fixtures, and uses targeted solutions to leave your washrooms completely hygienic and fresh."
+    ],
+    "includedTitle": "What's Included?",
+    "includedItems": [
+      "Toilet bowl deep scaling",
+      "Washbasin and mirror polishing",
+      "Wall tile scrubbing",
+      "Shower enclosure cleaning",
+      "Tap and steel fixture descaling",
+      "Hard water stain treatment",
+      "Floor scrubbing",
+      "Drain unclogging and cleaning",
+      "Exhaust fan dusting"
+    ],
+    "featureSections": [
+      {
+        "title": "Why Book Bathroom Deep Cleaning?",
+        "items": [
+          {
+            "title": "Stain Removal",
+            "desc": "Tough action against calcium and soap build-up."
+          },
+          {
+            "title": "Sanitization",
+            "desc": "Kills germs hiding in grout lines and corners."
+          },
+          {
+            "title": "Odor Control",
+            "desc": "Leaves the bathroom smelling clean and neutral."
+          },
+          {
+            "title": "Fixture Protection",
+            "desc": "Safe products that won't damage your steel fittings."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "The Result",
+    "benefitsItems": [
+      "Spotless tiles and mirrors",
+      "Shinier taps and fixtures",
+      "Completely disinfected toilet areas",
+      "Fresh smelling environment"
+    ]
+  },
+  {
+    "slug": "carpet-cleaning",
+    "pageTitle": "Carpet & Rug Cleaning",
+    "pageLead": "Industrial-grade carpet cleaning to extract deep-seated dust, remove stains, and refresh your flooring.",
+    "aboutImage": "/images/carpet-cleanning.webp",
+    "aboutTitle": "Deep Carpet Extraction",
+    "aboutParagraphs": [
+      "Carpets act like giant filters, trapping dust, skin cells, and allergens deep within their fibers. Vacuuming only removes the surface layer.",
+      "We use professional injection-extraction machines that wash the carpet fibers and immediately extract the dirty water, ensuring a thorough clean that dries quickly."
+    ],
+    "includedTitle": "Our Process",
+    "includedItems": [
+      "Dry vacuuming to remove loose dirt",
+      "Spot treatment for visible stains",
+      "Application of fabric-safe shampoo",
+      "Mechanical scrubbing of fibers",
+      "Wet extraction of dirty water",
+      "Odor neutralization",
+      "Grooming of carpet pile"
+    ],
+    "featureSections": [
+      {
+        "title": "Suitable For",
+        "items": [
+          {
+            "title": "Residential Carpets",
+            "desc": "Living room rugs and wall-to-wall bedroom carpets."
+          },
+          {
+            "title": "Office Flooring",
+            "desc": "High-traffic commercial carpet tiles."
+          },
+          {
+            "title": "Hotels & Venues",
+            "desc": "Large banquet halls and corridors."
+          },
+          {
+            "title": "Post-Event Cleanup",
+            "desc": "Heavy stain treatment after gatherings."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Why Clean Your Carpets?",
+    "benefitsItems": [
+      "Removes trapped allergens and dust mites",
+      "Lifts flattened fibers",
+      "Treats stubborn food and drink spills",
+      "Extends the lifespan of the carpet"
+    ]
+  },
+  {
+    "slug": "commercial-cleaning",
+    "pageTitle": "Commercial Cleaning Solutions",
+    "pageLead": "Reliable daily or weekly cleaning contracts for retail stores, showrooms, and commercial properties.",
+    "aboutImage": "/images/commercial-cleaning.webp",
+    "aboutTitle": "Keeping Your Business Spotless",
+    "aboutParagraphs": [
+      "The cleanliness of your commercial space directly impacts customer perception and employee morale. We provide structured cleaning services tailored to your operating hours.",
+      "Whether you manage a showroom, a retail outlet, or a clinic, our teams arrive fully equipped to maintain high standards of hygiene."
+    ],
+    "includedTitle": "Typical Service Scope",
+    "includedItems": [
+      "Glass storefront and window cleaning",
+      "Hard floor sweeping and mopping",
+      "Product display dusting",
+      "Customer washroom maintenance",
+      "Staff breakroom cleaning",
+      "Trash collection and disposal",
+      "High-touch surface wipe-downs"
+    ],
+    "featureSections": [
+      {
+        "title": "Sectors We Serve",
+        "items": [
+          {
+            "title": "Retail Stores",
+            "desc": "Boutiques, electronics shops, and supermarkets."
+          },
+          {
+            "title": "Showrooms",
+            "desc": "Car dealerships and furniture outlets."
+          },
+          {
+            "title": "Clinics",
+            "desc": "Dental offices and healthcare centers."
+          },
+          {
+            "title": "Fitness Centers",
+            "desc": "Gyms requiring heavy sanitization."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Business Benefits",
+    "benefitsItems": [
+      "Better first impressions for customers",
+      "Compliance with health standards",
+      "Reduced staff sick days",
+      "Flexible scheduling to avoid disruption"
+    ]
+  },
+  {
+    "slug": "corporate-office-cleaning",
+    "pageTitle": "Corporate Office Cleaning",
+    "pageLead": "Structured housekeeping and cleaning services for IT parks, BPOs, and corporate workspaces.",
+    "aboutImage": "/images/corporate-office.webp",
+    "aboutTitle": "Professional Office Housekeeping",
+    "aboutParagraphs": [
+      "A clean office is essential for productivity and employee health. We provide dedicated cleaning staff to manage daily upkeep of corporate environments.",
+      "From desk sanitization to managing pantry hygiene, we ensure your workspace is ready for business every single day."
+    ],
+    "includedTitle": "Office Cleaning Checklist",
+    "includedItems": [
+      "Workstation and desk dusting",
+      "Conference room preparation",
+      "Reception area detailing",
+      "Pantry and cafeteria cleaning",
+      "Restroom restocking and sanitization",
+      "Carpet vacuuming",
+      "Glass partition cleaning",
+      "IT equipment careful dusting"
+    ],
+    "featureSections": [
+      {
+        "title": "Service Options",
+        "items": [
+          {
+            "title": "Daily Housekeeping",
+            "desc": "Full-time staff deployed at your office."
+          },
+          {
+            "title": "Deep Cleaning",
+            "desc": "Quarterly intensive cleaning sessions."
+          },
+          {
+            "title": "Post-Construction",
+            "desc": "Cleaning after office renovations."
+          },
+          {
+            "title": "Weekend Cleans",
+            "desc": "Heavy maintenance while staff is away."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Why Hire Us?",
+    "benefitsItems": [
+      "No hassle of managing in-house cleaners",
+      "Consistent quality checks",
+      "Use of commercial-grade supplies",
+      "Trained staff wearing proper uniforms"
+    ]
+  },
+  {
+    "slug": "home-deep-cleaning",
+    "pageTitle": "Home Deep Cleaning",
+    "pageLead": "Intensive top-to-bottom cleaning for your apartment or villa, covering areas regular maids miss.",
+    "aboutImage": "/images/banner.webp",
+    "aboutTitle": "Complete Home Reset",
+    "aboutParagraphs": [
+      "Standard daily sweeping and mopping isn't enough to keep a home truly clean. Over time, grime builds up on fans, windows, kitchen cabinets, and bathroom tiles.",
+      "Our full home deep cleaning service is a comprehensive process where a team of professionals spends hours detailing every room in your house."
+    ],
+    "includedTitle": "What Gets Cleaned?",
+    "includedItems": [
+      "Ceiling fans, lights, and switchboards",
+      "Window panes, grills, and tracks",
+      "Kitchen degreasing (cabinets and tiles)",
+      "Bathroom hard water stain removal",
+      "Balcony washing",
+      "Floor machine scrubbing",
+      "Dry vacuuming of sofas and mattresses",
+      "Wardrobe exterior cleaning"
+    ],
+    "featureSections": [
+      {
+        "title": "Perfect Timing For:",
+        "items": [
+          {
+            "title": "Festivals",
+            "desc": "Diwali and major holiday preparations."
+          },
+          {
+            "title": "Moving In/Out",
+            "desc": "Pre-occupancy or end-of-lease cleaning."
+          },
+          {
+            "title": "Post-Renovation",
+            "desc": "Clearing out fine construction dust."
+          },
+          {
+            "title": "Annual Upkeep",
+            "desc": "Yearly deep maintenance."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "",
+    "benefitsItems": []
+  },
+  {
+    "slug": "housekeeping-services",
+    "pageTitle": "Facility Housekeeping Services",
+    "pageLead": "Contractual manpower and housekeeping management for residential societies and large facilities.",
+    "aboutImage": "/images/housekeeping-service.webp",
+    "aboutTitle": "Facility Maintenance Staff",
+    "aboutParagraphs": [
+      "Managing cleanliness in large residential complexes or commercial buildings requires a structured approach. We provide trained housekeeping personnel and supervisors.",
+      "We handle the schedules, the cleaning chemicals, the equipment, and the staff management so facility managers can focus on operations."
+    ],
+    "includedTitle": "Scope of Work",
+    "includedItems": [
+      "Lobby and corridor sweeping/mopping",
+      "Elevator cleaning and polishing",
+      "Basement and parking lot sweeping",
+      "Clubhouse and gym maintenance",
+      "Garbage collection coordination",
+      "Staircase washing",
+      "Common washroom upkeep"
+    ],
+    "featureSections": [
+      {
+        "title": "Facilities Managed",
+        "items": [
+          {
+            "title": "Residential Societies",
+            "desc": "Apartment complexes and gated communities."
+          },
+          {
+            "title": "Tech Parks",
+            "desc": "Large scale commercial grounds."
+          },
+          {
+            "title": "Educational Institutes",
+            "desc": "Schools and college campuses."
+          },
+          {
+            "title": "Hotels",
+            "desc": "Back-of-house and public area cleaning."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "",
+    "benefitsItems": []
+  },
+  {
+    "slug": "kitchen-cleaning",
+    "pageTitle": "Kitchen Deep Cleaning",
+    "pageLead": "Targeted degreasing and sanitization for residential kitchens and commercial food prep areas.",
+    "aboutImage": "/images/kitchen-deep-cleaning.webp",
+    "aboutTitle": "Cutting Through the Grease",
+    "aboutParagraphs": [
+      "Indian cooking involves oil and spices that inevitably settle on kitchen cabinets, tiles, and exhaust fans. This sticky layer is a magnet for dust and pests.",
+      "Our kitchen deep cleaning service specifically targets this grease buildup using safe, heavy-duty degreasers to restore your kitchen's surfaces."
+    ],
+    "includedTitle": "Kitchen Focus Areas",
+    "includedItems": [
+      "Exhaust fan and chimney exterior degreasing",
+      "Gas stove and countertop scrubbing",
+      "Wall tile grease removal",
+      "Cabinet and drawer exterior wiping",
+      "Sink and faucet descaling",
+      "Kitchen floor scrubbing",
+      "Appliance exteriors (fridge, microwave)"
+    ],
+    "featureSections": [
+      {
+        "title": "Kitchen Environments",
+        "items": [
+          {
+            "title": "Home Kitchens",
+            "desc": "Standard residential deep cleans."
+          },
+          {
+            "title": "Cloud Kitchens",
+            "desc": "Commercial food prep spaces."
+          },
+          {
+            "title": "Restaurants",
+            "desc": "Heavy-duty commercial kitchens."
+          },
+          {
+            "title": "Cafeterias",
+            "desc": "Office and school dining areas."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Why Focus on the Kitchen?",
+    "benefitsItems": [
+      "Reduces risk of pest infestations",
+      "Improves food safety and hygiene",
+      "Extends the life of modular cabinets",
+      "Makes daily maintenance much easier"
+    ]
+  },
+  {
+    "slug": "maid-services",
+    "pageTitle": "Professional Maid Services",
+    "pageLead": "Reliable, background-verified domestic help for your daily household chores.",
+    "aboutImage": "/images/kitchen-cleaning.webp",
+    "aboutTitle": "Dependable Domestic Help",
+    "aboutParagraphs": [
+      "Finding reliable domestic help can be challenging. We provide verified and trained maids to assist with your daily household tasks.",
+      "Whether you need part-time help for specific chores or full-time assistance, we match you with personnel suited to your family's needs."
+    ],
+    "includedTitle": "Household Chores",
+    "includedItems": [
+      "Daily sweeping and mopping",
+      "Dusting of furniture and surfaces",
+      "Dishwashing and kitchen cleanup",
+      "Basic bathroom cleaning",
+      "Laundry assistance (washing/folding)",
+      "Balcony maintenance",
+      "Trash disposal"
+    ],
+    "featureSections": [
+      {
+        "title": "Arrangement Types",
+        "items": [
+          {
+            "title": "Part-Time",
+            "desc": "Specific hours per day for targeted chores."
+          },
+          {
+            "title": "Full-Time (Live-out)",
+            "desc": "8-10 hours of daily comprehensive help."
+          },
+          {
+            "title": "Temporary Replacement",
+            "desc": "Coverage while your regular maid is away."
+          },
+          {
+            "title": "Pre/Post Party",
+            "desc": "Extra help for hosting events at home."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "The Advantage",
+    "benefitsItems": [
+      "Background verified personnel",
+      "Trained in proper cleaning techniques",
+      "Reliable replacements if someone is absent",
+      "Clear terms of service"
+    ]
+  },
+  {
+    "slug": "restaurant-cleaning",
+    "pageTitle": "Restaurant & Cafe Cleaning",
+    "pageLead": "Specialized cleaning to maintain hygiene standards in dining areas and commercial kitchens.",
+    "aboutImage": "/images/restaurant-cleaning.webp",
+    "aboutTitle": "Maintaining Dining Standards",
+    "aboutParagraphs": [
+      "In the food industry, cleanliness is just as important as the menu. A sticky table or dirty restroom can cost you repeat customers.",
+      "We provide scheduled cleaning services that occur outside of your operating hours, ensuring your venue is spotless before the first customer arrives."
+    ],
+    "includedTitle": "Front & Back of House",
+    "includedItems": [
+      "Dining table and chair sanitization",
+      "Hard floor scrubbing and buffing",
+      "Customer restroom deep cleaning",
+      "Bar and counter detailing",
+      "Commercial kitchen degreasing",
+      "Window and facade glass cleaning",
+      "Trash area sanitization"
+    ],
+    "featureSections": [
+      {
+        "title": "Food Venues",
+        "items": [
+          {
+            "title": "Fine Dining",
+            "desc": "Detailed care for premium interiors."
+          },
+          {
+            "title": "QSRs",
+            "desc": "Fast-paced daily maintenance."
+          },
+          {
+            "title": "Pubs & Bars",
+            "desc": "Sticky floor and heavy spill cleanup."
+          },
+          {
+            "title": "Food Courts",
+            "desc": "High volume common area management."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Why It Matters",
+    "benefitsItems": [
+      "Pass health and safety inspections easily",
+      "Better customer reviews on ambiance",
+      "Safer environment for kitchen staff",
+      "Prolonged lifespan of expensive furnishings"
+    ]
+  },
+  {
+    "slug": "sofa-cleaning",
+    "pageTitle": "Sofa & Upholstery Cleaning",
+    "pageLead": "Professional extraction cleaning for fabric sofas, recliners, and dining chairs to remove stains and odors.",
+    "aboutImage": "/images/sofa-cleaning.webp",
+    "aboutTitle": "Reviving Your Upholstery",
+    "aboutParagraphs": [
+      "Sofas absorb sweat, food spills, dust, and pet dander daily. Over time, fabric loses its color and begins to smell stale.",
+      "Our sofa shampooing service injects cleaning solution directly into the upholstery and extracts the dirty liquid, pulling out years of accumulated grime."
+    ],
+    "includedTitle": "The Shampooing Process",
+    "includedItems": [
+      "Dry vacuuming of crevices and cushions",
+      "Targeted stain spotting",
+      "Application of fabric-specific shampoo",
+      "Gentle manual scrubbing",
+      "High-suction wet extraction",
+      "Moisture removal for faster drying",
+      "Cushion rearrangement"
+    ],
+    "featureSections": [
+      {
+        "title": "What We Clean",
+        "items": [
+          {
+            "title": "Fabric Sofas",
+            "desc": "L-shaped, multi-seaters, and loveseats."
+          },
+          {
+            "title": "Dining Chairs",
+            "desc": "Upholstered seats and backs."
+          },
+          {
+            "title": "Mattresses",
+            "desc": "Deep dust mite extraction."
+          },
+          {
+            "title": "Office Chairs",
+            "desc": "Mesh and fabric workstation chairs."
+          }
+        ]
+      }
+    ],
+    "benefitsTitle": "Sofa Cleaning Benefits",
+    "benefitsItems": [
+      "Restores original fabric brightness",
+      "Removes stale odors",
+      "Extracts allergens and dust mites",
+      "Cheaper than reupholstering"
+    ]
+  }
+]
